@@ -1,0 +1,14 @@
+services:
+  baeksu:
+    build: .
+    restart: unless-stopped
+    environment:
+      BAEKSU_DISCORD_TOKEN: ${BAEKSU_DISCORD_TOKEN}
+      CONFIG_FILE: /data/baeksu.json
+      BAEKSU_DAVE_LOG_LEVEL: ${BAEKSU_DAVE_LOG_LEVEL:-Warning}
+      BAEKSU_AUDIO_HARD_RECOVERY: ${BAEKSU_AUDIO_HARD_RECOVERY:-0}
+    volumes:
+      - baeksu-data:/data
+
+volumes:
+  baeksu-data:

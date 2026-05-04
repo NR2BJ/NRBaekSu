@@ -1,0 +1,17 @@
+# Local runtime data and secrets
+.env
+*.env
+/data/
+baeksu.json
+
+# Build outputs
+bin/
+obj/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Agent handoff log is intentionally local-only.
+worklog.md
