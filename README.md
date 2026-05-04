@@ -43,7 +43,3 @@ Add `BAEKSU_DISCORD_TOKEN` in Portainer environment variables or stack variables
 - `/vcleave`: Clear the saved voice channel and leave.
 - `/vcrejoin`: Rejoin the saved channel.
 - `/vcstatus`: Show saved/current voice channel state.
-
-## Migration Notes
-
-Do not run the same bot token on two hosts at the same time. Stop the old `baeksu` container before starting this stack on Oracle A1.
